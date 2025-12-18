@@ -9,4 +9,28 @@
 
 }
 
+.card {
+  background-color: #6b0018;     
+  padding: 28px 40px;
+  border-radius: 16px;
+  max-width: 900px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  color: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+  margin: 30px 0px;
+}
 
+
+.card h1 {
+  margin: 0 0 12px;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.card p {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #f1f1f1;
+}
